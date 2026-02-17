@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Life Key - Emergency Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8fb;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #b30000;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+        }
+
+        .profile img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            margin-right: 20px;
+            background-color: #ddd;
+        }
+
+        .alert {
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .red { background-color: #ffcccc; color: #990000; }
+        .orange { background-color: #ffe5cc; color: #cc6600; }
+        .blue { background-color: #cce6ff; color: #004080; }
+        .purple { background-color: #e6ccff; color: #5a0099; }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        .buttons button {
+            padding: 10px 15px;
+            margin-right: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn-primary { background-color: #007bff; color: white; }
+        .btn-success { background-color: #28a745; color: white; }
+        .btn-danger { background-color: #dc3545; color: white; }
+
+        .footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    EMERGENCY PATIENT INFORMATION  
+    <br>
+    NFC HEALTH CARD SCANNED – CRITICAL DATA LOADED
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <div class="profile">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Patient Photo">
+
+            <div>
+                <h2>ANIL SHARMA</h2>
+                <p><strong>Age:</strong> 54</p>
+                <p><strong>Gender:</strong> Male</p>
+                <p><strong>DOB:</strong> 12-08-1970</p>
+                <p><strong>Blood Group:</strong> O+</p>
+                <p><strong>Emergency Contact:</strong> 9876543210</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="alert red">
+        ⚠ ALLERGY: Penicillin
+    </div>
+
+    <div class="alert orange">
+        CONDITION: Diabetes, Hypertension
+    </div>
+
+    <div class="alert blue">
+        ON MEDICATION: Blood Thinners
+    </div>
+
+    <div class="alert purple">
+        PACEMAKER IMPLANTED
+    </div>
+
+    <div class="card">
+        <h3>Recent Medical History</h3>
+        <ul>
+            <li>Heart Attack – 2020</li>
+            <li>Bypass Surgery – 2021</li>
+            <li>Asthma</li>
+        </ul>
+
+        <div class="buttons">
+            <button class="btn-danger">Alert Family</button>
+            <button class="btn-primary">Access Full Records</button>
+            <button class="btn-success">Continue to Treatment</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    Life Key Smart Health Emergency System © 2026
+</div>
+
+</body>
+</html>
